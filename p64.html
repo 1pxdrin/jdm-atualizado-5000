@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Farol Dianteiro Jeep Compass</title>
+  <style>
+    body {font-family:'Segoe UI',sans-serif;background:#f9f9f9;margin:0;padding:0;}
+    header {background:#0b4700;color:#fff;text-align:center;padding:20px;}
+    .container {max-width:1100px;margin:40px auto;padding:20px;display:flex;flex-wrap:wrap;gap:40px;background:#fff;border-radius:12px;box-shadow:0 4px 10px rgba(0,0,0,0.1);}
+    .product-image{flex:1 1 400px;display:flex;align-items:center;justify-content:center;}
+    .product-image img{width:100%;max-width:480px;border-radius:10px;}
+    .product-details{flex:1 1 500px;}
+    .product-details h2{color:#222;margin-bottom:10px;}
+    .product-details p{color:#444;line-height:1.6;}
+    .price{font-size:24px;color:#1e8a00;margin-top:20px;font-weight:bold;}
+    .buttons{margin-top:30px;display:flex;gap:15px;flex-wrap:wrap;}
+    button{padding:15px 30px;font-size:16px;border:none;border-radius:6px;cursor:pointer;transition:0.3s;}
+    .btn-cart{background:#058d00;color:white;}
+    .btn-cart:hover{background:#007a0f;}
+    .btn-buy{background:#0b4700;color:white;}
+    .btn-buy:hover{background:#0a3d00;}
+    footer{text-align:center;color:#999;font-size:14px;padding:20px;margin-top:60px;}
+  </style>
+</head>
+<body>
+  <header><h1>Farol Dianteiro Jeep Compass</h1></header>
+  <div class="container">
+    <div class="product-image">
+      <a href="p65.html" title="Ver produto relacionado (p65)"><img src="https://via.placeholder.com/480x320?text=Farol+Dianteiro+Jeep+Compass" alt="Farol Dianteiro Jeep Compass"></a>
+    </div>
+    <div class="product-details">
+      <h2>Iluminação moderna e eficiente</h2>
+      <p>
+        O Farol Dianteiro Jeep Compass garante alta luminosidade e encaixe perfeito no veículo, mantendo o visual original.  
+        Produzido com materiais resistentes e tecnologia de ponta para máxima durabilidade.
+      </p>
+      <div class="price">R$ 1.980,00</div>
+      <div class="buttons">
+        <!-- ao adicionar, guarda e redireciona para p65.html -->
+        <button class="btn-cart" onclick="adicionarCarrinhoRedirect('Farol Dianteiro Jeep Compass',1980,'p65.html')">Adicionar ao Carrinho</button>
+        <!-- Comprar Agora leva para p65.html -->
+        <button class="btn-buy" onclick="window.location.href='p65.html'">Comprar Agora</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>&copy; 2025 Sua Loja de Autopeças. Todos os direitos reservados.</footer>
+
+  <script>
+    function adicionarCarrinhoRedirect(nome, preco, redirectUrl){
+      const carrinho = JSON.parse(localStorage.getItem("carrinho")) || [];
+      carrinho.push({ nome, preco });
+      localStorage.setItem("carrinho", JSON.stringify(carrinho));
+      // redireciona para a página relacionada (p65.html)
+      window.location.href = redirectUrl;
+    }
+    function adicionarCarrinho(nome, preco){
+      adicionarCarrinhoRedirect(nome, preco, 'index.html');
+    }
+  </script>
+</body>
+</html>

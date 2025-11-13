@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <script src="script.js" defer></script>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>JDMpeças</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="cores.css">
+
+
+</head>
+
+<body>
+
+
+  <header>
+    <div class="frete-gratis-banner">
+      🚚 Frete Grátis em compras acima de 800R$ !
+    </div>
+    <h1>JDMpeças</h1>
+    <div class="icons">
+      <span class="icon-search" title="Pesquisar">🔍</span>
+
+
+      <span class="login-area" title="Login">
+        <img src="https://cdn-icons-png.flaticon.com/512/149/149071.png" alt="Usuário" class="user-icon">
+        <span class="login-text">Entrar / Cadastrar</span>
+      </span>
+      <div class="icons">
+        <div class="cart-icon" onclick="openCart()">
+          🛒 <span id="cart-count">0</span>
+        </div>
+
+      </div>
+
+      <!-- Contador no ícone do carrinho -->
+
+
+
+    </div>
+    <nav>
+      <a href="#produtos">Produtos</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+      <a href="#colaboradores">Colaboradores</a>
+    </nav>
+  </header>
+  <div id="cart-modal" class="modal">
+    <div class="modal-content">
+      <span id="btn-fechar-carrinho">&times;</span>
+      <h2>Seu Carrinho</h2>
+      <ul id="cart-items"></ul>
+      <button id="checkout-btn">Finalizar Compra</button>
+    </div>
+  </div>
+
+  <!-- Caixa de pesquisa oculta -->
+  <div id="search-box">
+    <input type="text" id="pesquisa" placeholder="Pesquisar produtos...">
+  </div>
+
+  <div class="promo-banner">
+    <img src="https://cdn-icons-png.flaticon.com/512/107/107831.png" alt="Promoção" class="promo-icon">
+    <div>
+      <h2>Super Ofertas!</h2>
+      <p>Até 50% OFF em itens selecionados 🚗💨</p>
+    </div>
+  </div>
+  
+<section class="filters">
+  <h2>Filtrar Produtos</h2>
+  <div class="filter-box">
+    <select id="marcaSelect">
+      <option value="all">Todas as Marcas</option>
+      <option value="honda">Honda</option>
+      <option value="volkswagem">Volkswagem</option>
+      <option value="fiat">Fiat</option>
+      <option value="renault">Renault</option>
+      <option value="chevrolet">Chevrolet</option>
+      <option value="toyota">Toyota</option>
+      <option value="nissan">Nissan</option>
+      <option value="peugeot">Peugeot</option>
+      <option value="kia">Kia</option>
+      <option value="hyundai">Hyundai</option>
+    </select>
+
+    <select id="tipoSelect">
+      <option value="all">Todos os Tipos</option>
+      <option value="rodas">Rodas</option>
+      <option value="motor">Motor</option>
+      <option value="eletrica">Elétrica</option>
+      <option value="suspensao">Suspensão</option>
+      <option value="freios">Freios</option>
+      <option value="carroceria">Carroceria</option>
+    </select>
+
+    <button id="filtrarBtn">Filtrar</button>
+  </div>
+</section>
+
+
+  <div class="container">
+    <section id="produtos">
+      <h2>Nossos Produtos</h2>
+      <div class="produtos">
+        <div class="produto">
+          <img
+            src="https://http2.mlstatic.com/D_NQ_NP_757678-MLB50236056916_062022-O-kit-filtro-oleo-15w40-ford-ka-10-16-fiesta-10-zetec-rocam.webp"
+            alt="Kit Filtro Óleo">
+          <h3>Kit filtro de óleo com óleo W-40 e filtro de óleo</h3>
+          <p>Filtro de óleo + óleo lubrificante W-40 para alta performance.</p>
+          <div class="preco">R$ 120,00</div>
+          <a href="p.html" class="btn-comprar">Comprar</a>
+        </div>
+
+        <div class="produto">
+          <img src="https://ceramicpower.com.br/wp-content/uploads/2018/04/home_embreagem.jpg"
+            alt="Embreagem de cerâmica">
+          <h3>Kit embreagem cerâmica</h3>
+          <p>Embreagem de alta resistência para melhor desempenho e durabilidade.</p>
+          <div class="preco">R$ 850,00</div>
+          <a href="p2.html" class="btn-comprar">Comprar</a>
+        </div>
+
+        <div class="produto">
+          <img src="https://down-br.img.susercontent.com/file/sg-11134201-7rdwk-m012odyhqaw3e4"
+            alt="Kit de Molas Esportivas">
+          <h3>Kit buchas e molas esportivas</h3>
+          <p>Buchas e molas de suspensão esportivas para maior estabilidade.</p>
+          <div class="preco">R$ 460,00</div>
+          <a href="p3.html" class="btn-comprar">Comprar</a>
+        </div>
+
+        <div class="produto">
+          <img src="http://leopneus.com.br/wp-content/uploads/2021/10/TE37.png" alt="Roda TE37">
+          <h3>Rodas aro 18</h3>
+          <p>Rodas aro 18 de liga leve para visual e desempenho esportivo.</p>
+          <div class="preco">R$ 1.250,00</div>
+          <a href="p4.html" class="btn-comprar">Comprar</a>
+        </div>
+
+        <div class="produto">
+          <img src="https://cf.shopee.com.br/file/sg-11134201-7rd3x-m7zj60xvqihh40" alt="Tela Multimídia">
+          <h3>Tela multimídia</h3>
+          <p>Tela touchscreen com funções GPS, Bluetooth e mídia integrada.</p>
+          <div class="preco">R$ 980,00</div>
+          <a href="p5.html" class="btn-comprar">Comprar</a>
+        </div>
+
+        <div class="produto">
+          <img
+            src="https://images.cws.digital/produtos/gg/26/40/kit-de-reparo-da-bomba-hidraulica-6344026-1553028663804.jpg"
+            alt="Kit bomba hidráulica">
+          <h3>Kit bomba direção hidráulica</h3>
+          <p>Bomba hidráulica de direção para melhor controle e conforto.</p>
+          <div class="preco">R$ 720,00</div>
+          <a href="p6.html" class="btn-comprar">Comprar</a>
+        </div>
+
+        <div class="produto">
+          <img
+            src="https://images.tcdn.com.br/img/img_prod/150352/kit_pastilha_de_freio_dianteira_e_traseira_cruze_tracker_bosch_bb1101_bb1102_5302_1_f4dc7d0eb212c7597a428b72c8a2f01f.jpg"
+            alt="Kit pastilhas de freio">
+          <h3>Kit pastilhas de freio</h3>
+          <p>Pastilhas de alta performance para maior segurança e durabilidade.</p>
+          <div class="preco">R$ 340,00</div>
+          <a href="p7.html" class="btn-comprar">Comprar</a>
+        </div>
+
+        <div class="produto">
+          <img
+            src="https://31b93296e4855c6e.cdn.gocache.net/loja/imagens/full/filtro-de-ar-esportivo-race-chrome-black-race-rigido-rc040-oferta.png"
+            alt="Filtro de ar esportivo">
+          <h3>Filtro de ar esportivo</h3>
+          <p>Filtro que melhora a entrada de ar para maior potência do motor.</p>
+          <div class="preco">R$ 180,00</div>
+          <a href="p8.html" class="btn-comprar">Comprar</a>
+        </div>
+
+        <div class="produto">
+          <img src="https://31b93296e4855c6e.cdn.gocache.net/loja/imagens/full/abafador-luzian-la012-05.png"
+            alt="Escapamento esportivo">
+          <h3>Escapamento esportivo</h3>
+          <p>Escapamento que potencializa o som e o desempenho do veículo.</p>
+          <div class="preco">R$ 1.100,00</div>
+          <a href="p9.html" class="btn-comprar">Comprar</a>
+        </div>
+
+        <div class="produto">
+          <img
+            src="https://a-static.mlcdn.com.br/800x560/kit-4-pneu-pirelli-aro-18-235-55r18-104v-extra-load-scorpion-verde-all-season/lojahipervarejo/dcf5952f0075f3c59a1a0e57fe0910fc/0a63dac8c826f30d76a3dc57c68087d2.jpeg"
+            alt="Pneus Pirelli">
+          <h3>Pneus pirelli</h3>
+          <p>Pneus com alta aderência para melhor performance em curvas.</p>
+          <div class="preco">R$ 900,00</div>
+          <a href="p10.html" class="btn-comprar">Comprar</a>
+        </div>
+
+        <div class="produto">
+          <img
+            src="https://31b93296e4855c6e.cdn.gocache.net/loja/imagens/full/kit-volante-e-cubo-lotse-ring-camurca-tarja-amarela.png"
+            alt="Volante esportivo">
+          <h3>Volante esportivo</h3>
+          <p>Volante com acabamento em couro para melhor pegada e estilo.</p>
+          <div class="preco">R$ 450,00</div>
+          <a href="p11.html" class="btn-comprar">Comprar</a>
+        </div>
+
+        <div class="produto">
+          <img
+            src="https://cdn.awsli.com.br/800x800/2730/2730299/produto/318240791/fc66afebcf54a62229d4757c4fb64bfd-ywmo4980t9.png"
+            alt="Kit câmbio">
+          <h3>Kit câmbio manual forjado</h3>
+          <p>Kit para câmbio com maior resistência e troca mais rápida.</p>
+          <div class="preco">R$ 1.300,00</div>
+          <a href="p12.html" class="btn-comprar">Comprar</a>
+        </div>
+
+        <div class="produto">
+          <img
+            src="https://31b93296e4855c6e.cdn.gocache.net/loja/imagens/full/banco-concha-esportivo-driftmaster-logo-branco-oferta-01.png"
+            alt="Bancos concha">
+          <h3>Bancos concha</h3>
+          <p>Banco do motorista no formato concha para você dirigir confortável e como um piloto.</p>
+          <div class="preco">R$ 550,00</div>
+          <a href="p13.html" class="btn-comprar">Comprar</a>
+        </div>
+
+        <div class="produto">
+          <img
+            src="https://images.tcdn.com.br/img/img_prod/666313/bateria_automotiva_moura_78ah_m78le_cx_alta_33_1_20181130103548.jpg"
+            alt="Bateria automotiva">
+          <h3>Bateria automotiva</h3>
+          <p>Bateria de alta durabilidade para garantir partidas rápidas.</p>
+          <div class="preco">R$ 480,00</div>
+          <a href="p14.html" class="btn-comprar">Comprar</a>
+        </div>
+
+        <div class="produto">
+          <img src="https://cdn.awsli.com.br/600x700/457/457262/produto/44298088/e7948b3dfc.jpg" alt="Farol LED">
+          <h3>Farol LED</h3>
+          <p>Farol com iluminação LED para melhor visibilidade e estética.</p>
+          <div class="preco">R$ 720,00</div>
+          <a href="p15.html" class="btn-comprar">Comprar</a>
+        </div>
+
+        <div class="produto">
+          <img
+            src="https://paulinhomotos.fbitsstatic.net/img/p/filtro-combustivel-titan-150-bros-flex-bico-fino-metal-leve-70530/257244.jpg?w=565&h=565&v=no-change&qs=ignore"
+            alt="Filtro de combustível">
+          <h3>Filtro de combustível</h3>
+          <p>Filtro para manter a qualidade do combustível e proteger o motor.</p>
+          <div class="preco">R$ 150,00</div>
+          <a href="p16.html" class="btn-comprar">Comprar</a>
+        </div>
+     <div class="produto">
+  <img src="https://cdn.awsli.com.br/2500x2500/681/681045/produto/40169757/d0932af3c4.jpg" alt="Junta de Cabeçote">
+  <h3>Junta de cabeçote para Civic LX 2000</h3>
+  <p>Junta de cabeçote completa, compatível com motor D16Y7/D16Y8, vedação perfeita.</p>
+  <div class="preco">R$ 420,00</div>
+  <a href="p17.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://cdn.awsli.com.br/2500x2500/681/681045/produto/46898018/9634c0c1c6.jpg" alt="Kit Retentores Motor">
+  <h3>Kit retentores motor Civic LX 2000</h3>
+  <p>Inclui todos os retentores principais + retentor do virabrequim frontal — ideal para manutenção.</p>
+  <div class="preco">R$ 350,00</div>
+  <a href="p18.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://bahiapecas.com.br/wp-content/uploads/2022/08/752001-3.jpg" alt="Bomba d'Água">
+  <h3>Bomba d’água para Civic LX 2000</h3>
+  <p>Bomba de água nova, substituição direta, ajuda no sistema de arrefecimento.</p>
+  <div class="preco">R$ 295,00</div>
+  <a href="p19.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://cdn.awsli.com.br/300x300/681/681045/produto/204746289/f34c6043-44db-4a31-ad4c-4ea44a1372b7--1--954fuirvhi.png" alt="Tampa de Válvulas">
+  <h3>Tampa de válvulas com junta para Civic LX 2000</h3>
+  <p>Tampa de válvulas + junta + parafuso original, ideal para vedar fuga de óleo superior.</p>
+  <div class="preco">R$ 210,00</div>
+  <a href="p20.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://recycleapp-images-publish.s3.amazonaws.com/tistu_idEmpresa2_gmail.com_7nx40skoowp4bzkbajl8r7.jpg" alt="Coxim de Motor">
+  <h3>Coxim de motor para Civic LX 2000</h3>
+  <p>Coxim motor dianteiro direito – reduz vibração e ruído no compartimento do motor.</p>
+  <div class="preco">R$ 165,00</div>
+  <a href="p21.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://regicarautopecas.com.br/Uploads/Imagens/82490/82490.jpg" alt="Polia do Virabrequim">
+  <h3>Polia do virabrequim para Civic LX 2000</h3>
+  <p>Polia do virabrequim (Harmonic Balancer) para motor D16, excelente condição.</p>
+  <div class="preco">R$ 230,00</div>
+  <a href="p22.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://http2.mlstatic.com/D_NQ_NP_2X_974585-MLB46134337859_052021-T-kit-embreagem-honda-civic-16-16v-19922000-remanufaturad.webp" alt="Conjunto de Embreagem">
+  <h3>Conjunto de embreagem para Civic LX 2000</h3>
+  <p>Kit embreagem completo (disco + platô + rolamento) para motor 1.6 16V, compatível original.</p>
+  <div class="preco">R$ 480,00</div>
+  <a href="p23.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://31b93296e4855c6e.cdn.gocache.net/loja/imagens/full/filtro-kn-honda-civic-96-00-332120.png" alt="Filtro de Ar do Motor">
+  <h3>Filtro de ar do motor para Civic LX 2000</h3>
+  <p>Filtro de ar de qualidade, substituição simples, melhora a respiração do motor.</p>
+  <div class="preco">R$ 75,00</div>
+  <a href="p24.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://images.tcdn.com.br/img/img_prod/229689/cinta_airbag_hard_disc_honda_civic_1_6_de_1998_ate_2001_9728_5_20200923122936.jpg" alt="Cinta de Distribuição">
+  <h3>Cinta de distribuição para Civic LX 2000</h3>
+  <p>Cinto de distribuição + tensor + bomba alternadora original – manutenção preventiva recomendada.</p>
+  <div class="preco">R$ 310,00</div>
+  <a href="p25.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://paccini.fbitsstatic.net/img/p/radiador-honda-civic-1-5-1-6-1992-a-2000-com-ar-manual-procooler-94101/280631.jpg" alt="Radiador do Motor">
+  <h3>Radiador do motor para Civic LX 2000</h3>
+  <p>Radiador novo, compatível com motor 1.6, evita superaquecimento e perda de rendimento.</p>
+  <div class="preco">R$ 390,00</div>
+  <a href="p26.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://http2.mlstatic.com/D_NQ_NP_855967-MLB52572841770_112022-O.webp" alt="Cabeçote do Motor">
+  <h3>Cabeçote do motor para Civic LX 2000</h3>
+  <p>Cabeçote recondicionado ou novo, compatível com motor D16Y7/D16Y8, verifique código de peça.</p>
+  <div class="preco">R$ 1 150,00</div>
+  <a href="p27.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://http2.mlstatic.com/D_NQ_NP_639670-MLB51905483017_102022-O-coletor-admisso-honda-civic-lx-16-2000-v427.webp" alt="Coletor de Admissão">
+  <h3>Coletor de admissão para Civic LX 2000</h3>
+  <p>Coletor de admissão em alumínio, para motor 1.6 16V, melhora fluxo de ar.</p>
+  <div class="preco">R$ 480,00</div>
+  <a href="p28.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://images.tcdn.com.br/img/img_prod/953455/virabrequim_honda_civic_33493_1_775dbd5910ef2d5ab8c93bcb5f3768a9.jpeg" alt="Virabrequim">
+  <h3>Virabrequim (cambota) para Civic LX 2000</h3>
+  <p>Virabrequim novo ou recondicionado, peça crítica para a mecânica do motor.</p>
+  <div class="preco">R$ 850,00</div>
+  <a href="p29.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://http2.mlstatic.com/D_NQ_NP_2X_731902-MLB83311740899_032025-T.webp" alt="Árvore de Comando">
+  <h3>Árvore de comando para Civic LX 2000</h3>
+  <p>Árvore de comando de válvulas, compatível com motor D16, melhora desempenho.</p>
+  <div class="preco">R$ 620,00</div>
+  <a href="p30.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://img.olx.com.br/thumbs700x500/29/290573531736917.webp" alt="Bloco do Motor">
+  <h3>Bloco do motor para Civic LX 2000</h3>
+  <p>Bloco de motor ou peça principal, ideal para reconstrução completa.</p>
+  <div class="preco">R$ 1 980,00</div>
+  <a href="p31.html" class="btn-comprar">Comprar</a>
+</div>
+<div class="produto">
+  <img src="https://31b93296e4855c6e.cdn.gocache.net/loja/imagens/full/filtro-kn-novo-golf-20-novo-audi-18-333005.png" alt="Filtro de ar Golf GTI">
+  <h3>Filtro de Ar Golf GTI</h3>
+  <p>Filtro de ar de alta performance, ideal para Golf GTI 2.0 TSI.</p>
+  <div class="preco">R$ 180,00</div>
+  <a href="p1.html" class="btn-comprar">Comprar</a>
+</div>
+<div class="produto">
+  <img src="https://31b93296e4855c6e.cdn.gocache.net/loja/imagens/full/pastilha-freio-brembo-p85041.png" alt="Pastilha de freio Polo">
+  <h3>Pastilha de Freio Polo 1.6</h3>
+  <p>Pastilhas de freio dianteiras de alta durabilidade e frenagem segura.</p>
+  <div class="preco">R$ 220,00</div>
+  <a href="p2.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://pitstop.vtexassets.com/arquivos/ids/157082/FAROLH1H7DIANTEIROESQUERDOARTEB-0160819-1.jpg?v=638164363169230000" alt="Farol Saveiro G6">
+  <h3>Farol Dianteiro Saveiro G6</h3>
+  <p>Farol original com excelente iluminação e encaixe perfeito.</p>
+  <div class="preco">R$ 680,00</div>
+  <a href="p3.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://images.tcdn.com.br/img/img_prod/831321/retrovisor_eletrico_direito_gol_voyage_g6_g7_g8_2013_a_2023_branco_sem_pisca_sem_rebatimento_peca_1_933272048_1_e7da84d51ff5c5c33f9a0ad2e2168677.jpg" alt="Retrovisor Gol G7">
+  <h3>Retrovisor Gol G7 Elétrico</h3>
+  <p>Retrovisor elétrico completo com regulagem interna e carcaça preta.</p>
+  <div class="preco">R$ 340,00</div>
+  <a href="p4.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://images.tcdn.com.br/img/img_prod/327839/amortecedor_dianteiro_fox_00_par_reciclado_37078_1_20201211121942.png" alt="Amortecedor dianteiro Fox">
+  <h3>Amortecedor Dianteiro Fox</h3>
+  <p>Amortecedor pressurizado que garante conforto e estabilidade.</p>
+  <div class="preco">R$ 460,00</div>
+  <a href="p5.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://images.tcdn.com.br/img/img_prod/659062/parachoque_traseiro_voyage_g6_2013_2014_2015_2016_original_7645_1_3b88ff067a30c789103ef17eedf8b2f9_20230522144719.jpg" alt="Parachoque traseiro Voyage">
+  <h3>Para-choque Traseiro Voyage</h3>
+  <p>Peça original, resistente e com pintura pronta para instalação.</p>
+  <div class="preco">R$ 890,00</div>
+  <a href="p6.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://stgecomm.blob.core.windows.net/imagesprod2/0343405_lanterna-traseira-volkswagen-t-cross-lado-direito-volkswagen-2gp945096_450.jpeg " alt="Lanterna Traseira T-Cross">
+  <h3>Lanterna Traseira T-Cross</h3>
+  <p>Lanterna com design moderno e iluminação de LED.</p>
+  <div class="preco">R$ 720,00</div>
+  <a href="p7.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://tfdcu6.vtexassets.com/arquivos/ids/197472-800-auto?v=638217451260470000&width=800&height=auto&aspect=true" alt="Grade frontal Amarok">
+  <h3>Grade Frontal Amarok</h3>
+  <p>Grade frontal robusta, com acabamento cromado e encaixe perfeito.</p>
+  <div class="preco">R$ 1.050,00</div>
+  <a href="p8.html" class="btn-comprar">Comprar</a>
+</div>
+<!-- ===== FIAT ===== -->
+<div class="produto">
+  <img src="https://images.tcdn.com.br/img/img_prod/423787/kit_embreagem_palio_1000_todos_remanufaturada_603_1_20170817163711.jpg" alt="Embreagem Palio 1.0">
+  <h3>Kit Embreagem Palio 1.0</h3>
+  <p>Kit completo de embreagem com platô, disco e rolamento.</p>
+  <div class="preco">R$ 390,00</div>
+  <a href="p9.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://images.tcdn.com.br/img/img_prod/940224/par_farol_dianteiro_pisca_fiat_uno_1991_ate_2003_34632_1_8497900f70d9d84f1911617a7ac4e263.png" alt="Farol Uno Mille">
+  <h3>Farol Dianteiro Uno Mille</h3>
+  <p>Farol com lente de vidro e encaixe original de fábrica.</p>
+  <div class="preco">R$ 310,00</div>
+  <a href="p10.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://images.tcdn.com.br/img/img_prod/327839/par_amortecedor_traseiro_strada_fire_01_reciclado_37853_1_20201211121919.png" alt="Amortecedor Traseiro Strada">
+  <h3>Amortecedor Traseiro Strada</h3>
+  <p>Amortecedor pressurizado com alto desempenho em carga.</p>
+  <div class="preco">R$ 440,00</div>
+  <a href="p11.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://s2magazine.cdn.magazord.com.br/img/2023/07/produto/16114/kit-retrovisor-eletrico-tiltdown-fiat-argo-cronos-4p-tragial-2.jpg" alt="Retrovisor Argo">
+  <h3>Retrovisor Elétrico Argo</h3>
+  <p>Retrovisor completo com regulagem elétrica e pintura preta.</p>
+  <div class="preco">R$ 390,00</div>
+  <a href="p12.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://static.casteloautopecas.com.br/public/casteloautopecas/imagens/produtos/par-lanterna-traseira-fiat-toro-2016-ate-2021-6553bfb7689e1.jpg" alt="Lanterna Traseira Toro">
+  <h3>Lanterna Traseira Fiat Toro</h3>
+  <p>Lanterna LED original com alta durabilidade e design moderno.</p>
+  <div class="preco">R$ 820,00</div>
+  <a href="p13.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://static.casteloautopecas.com.br/public/casteloautopecas/imagens/produtos/par-lanterna-traseira-fiat-toro-2016-ate-2021-6553bfb7689e1.jpg" alt="Filtro de combustível Cronos">
+  <h3>Filtro de Combustível Cronos</h3>
+  <p>Filtro de alta eficiência que garante melhor desempenho ao motor.</p>
+  <div class="preco">R$ 120,00</div>
+  <a href="p14.html" class="btn-comprar">Comprar</a>
+</div>
+
+<!-- ===== RENAULT ===== -->
+<div class="produto">
+  <img src="https://peca.renault.com.br/img/imagens_produto/620226978r_120.jpg" alt="Parachoque Sandero">
+  <h3>Para-choque Dianteiro Sandero</h3>
+  <p>Peça com encaixe original e pintura primer pronta para aplicação.</p>
+  <div class="preco">R$ 780,00</div>
+  <a href="p15.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://images.tcdn.com.br/img/img_prod/659062/lanterna_traseira_logan_2014_2015_2016_2017_2018_2019_2020_tyc_31053_2_05f52c68ed24110dae80a5cc15e003cf_20230522125306.jpg" alt="Lanterna Logan">
+  <h3>Lanterna Traseira Logan</h3>
+  <p>Lanterna de alta resistência, idêntica à original Renault.</p>
+  <div class="preco">R$ 590,00</div>
+  <a href="p16.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://images.tcdn.com.br/img/img_prod/659062/farol_dianteiro_renault_duster_2010_2011_2012_2013_2014_cromado_depo_27731_1_6bb309792e6811b57bed4951d20c6cbd_20230522121733.jpg" alt="Farol Duster">
+  <h3>Farol Dianteiro Duster</h3>
+  <p>Farol de vidro cristal com iluminação potente e durável.</p>
+  <div class="preco">R$ 780,00</div>
+  <a href="p17.html" class="btn-comprar">Comprar</a>
+</div>
+<div class="produto">
+  <img src="https://cdn.awsli.com.br/2604/2604460/produto/314713875/22751_81771589-b6c1-4683-a594-1086ba7de8c2_500x500-rvbsmnbpko.jpg" alt="Amortecedor Kwid">
+  <h3>Amortecedor Dianteiro Kwid</h3>
+  <p>Amortecedor pressurizado ideal para conforto e estabilidade.</p>
+  <div class="preco">R$ 420,00</div>
+  <a href="p18.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://autoglass.vteximg.com.br/arquivos/ids/231696-500-500/Retrovisor-Captur-Externo-Esquerdo-Motorista-Eletrico-2017-a-2022-Metagal-Vmax---1935639.jpg" alt="Retrovisor Captur">
+  <h3>Retrovisor Captur Elétrico</h3>
+  <p>Retrovisor com regulagem elétrica e acabamento cromado.</p>
+  <div class="preco">R$ 520,00</div>
+  <a href="p19.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://rpoint-maverick-produtos.s3.amazonaws.com/loja/imagens/full/grade-renault-623107461r-1.jpeg" alt="Grade Frontal Oroch">
+  <h3>Grade Frontal Renault Oroch</h3>
+  <p>Grade robusta e moderna com acabamento preto brilhante.</p>
+  <div class="preco">R$ 840,00</div>
+  <a href="p20.html" class="btn-comprar">Comprar</a>
+</div>
+
+<!-- ===== CHEVROLET ===== -->
+<div class="produto">
+  <img src="https://images.tcdn.com.br/img/img_prod/476243/farol_dianteiro_lado_passageiro_onix_2020_a_2020_1343201_1_96bc4d47591f67d8872870c951cb9fbb_20240531131627.jpg" alt="Farol Onix">
+  <h3>Farol Dianteiro Onix</h3>
+  <p>Farol de lente cristal, iluminação forte e encaixe perfeito.</p>
+  <div class="preco">R$ 690,00</div>
+  <a href="p21.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://bite.vtexassets.com/arquivos/ids/159599/22518.jpg?v=636788276368200000" alt="Lanterna Traseira S10">
+  <h3>Lanterna Traseira S10</h3>
+  <p>Lanterna traseira robusta, ideal para uso off-road e urbano.</p>
+  <div class="preco">R$ 860,00</div>
+  <a href="p22.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://images.tcdn.com.br/img/img_prod/476243/retrovisor_eletrico_lado_motorista_prisma_novo_de_2013_a_2020_1303002_1_1fbbe59319e5450b8c4d025f674d12ba_20240531211620.png" alt="Retrovisor Prisma">
+  <h3>Retrovisor Prisma 1.4</h3>
+  <p>Retrovisor com ajuste elétrico e carcaça texturizada preta.</p>
+  <div class="preco">R$ 380,00</div>
+  <a href="p23.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://images.tcdn.com.br/img/img_prod/476243/amortecedor_dianteiro_lado_passageiro_cruze_2012_a_2021_motor_1_4_2206101_1_a77621d5b1994f528074b7ba04cd4233_20240531123421.jpg" alt="Amortecedor Cruze">
+  <h3>Amortecedor Dianteiro Cruze</h3>
+  <p>Amortecedor a gás, desenvolvido para estabilidade em alta velocidade.</p>
+  <div class="preco">R$ 560,00</div>
+  <a href="p24.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://images.tcdn.com.br/img/img_prod/1027273/filtro_de_ar_do_motor_gm_tracker_2014_2019_tecfil_arl8877_1257_1_97f5a47e2d664a21b9900315ef0ac9f0_20230802111120.jpg" alt="Filtro de ar Tracker">
+  <h3>Filtro de Ar Tracker</h3>
+  <p>Filtro de alta eficiência, ideal para uso em estrada e cidade.</p>
+  <div class="preco">R$ 150,00</div>
+  <a href="p25.html" class="btn-comprar">Comprar</a>
+</div>
+<!-- ===== TOYOTA ===== -->
+<div class="produto">
+  <img src="https://images.tcdn.com.br/img/img_prod/659062/farol_dianteiro_toyota_corolla_2014_2015_2016_2017_sem_projetor_depo_27815_1_683165c4aeaa2915bd7f9bad1cb49b55_20230522121758.jpg" alt="Farol Corolla">
+  <h3>Farol Dianteiro Corolla</h3>
+  <p>Farol de lente cristal com alta iluminação e encaixe original Toyota.</p>
+  <div class="preco">R$ 820,00</div>
+  <a href="p26.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://images.tcdn.com.br/img/img_prod/727287/filtro_oleo_lubrificante_hilux_2_5_2_7_2_8_3_0_4_0_2005_2019_sw4_4_0_v6_24v_2009_2012_3729_1_6c8d82e093c3ce8655d2e4135a5c166f_20220519205450.jpg" alt="Filtro de óleo Hilux">
+  <h3>Filtro de Óleo Hilux 3.0</h3>
+  <p>Filtro de alta performance, ideal para motores diesel da Hilux.</p>
+  <div class="preco">R$ 95,00</div>
+  <a href="p27.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://cdn.awsli.com.br/800x800/2592/2592224/produto/240000479/amortecedor-dianteiro-toyota-etios-2012-a-2021-trw-jgm4702s-oqf362402p.jpg" alt="Amortecedor Etios">
+  <h3>Amortecedor Dianteiro Etios</h3>
+  <p>Amortecedor pressurizado com excelente conforto e durabilidade.</p>
+  <div class="preco">R$ 430,00</div>
+  <a href="p28.html" class="btn-comprar">Comprar</a>
+</div>
+
+<!-- ===== HYUNDAI ===== -->
+<div class="produto">
+  <img src="https://static.casteloautopecas.com.br/public/casteloautopecas/imagens/produtos/par-farol-hyundai-hb20-2023-2024-66844744eea76.jpg" alt="Farol HB20">
+  <h3>Farol Dianteiro HB20</h3>
+  <p>Farol com lente transparente e acabamento idêntico ao original.</p>
+  <div class="preco">R$ 670,00</div>
+  <a href="p29.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://images.tcdn.com.br/img/img_prod/659062/lanterna_traseira_creta_2017_2018_2019_depo_30491_1_e60a52cd0aee155ee28597bd067a918c_20230522125036.jpg" alt="Lanterna Creta">
+  <h3>Lanterna Traseira Creta</h3>
+  <p>Lanterna com iluminação LED moderna e encaixe perfeito.</p>
+  <div class="preco">R$ 780,00</div>
+  <a href="p30.html" class="btn-comprar">Comprar</a>
+</div>
+
+<!-- ===== NISSAN ===== -->
+<div class="produto">
+  <img src="https://images.tcdn.com.br/img/img_prod/558956/retrovisor_eletrico_nissan_kicks_2016_a_2021_lado_direito_24271_2_3644d19d500668c0077ad314351ffc26_20240430155736.jpg" alt="Retrovisor Kicks">
+  <h3>Retrovisor Elétrico Kicks</h3>
+  <p>Retrovisor com regulagem elétrica e acabamento preto brilhante.</p>
+  <div class="preco">R$ 490,00</div>
+  <a href="p31.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://images.tcdn.com.br/img/img_prod/659062/grade_dianteira_frontier_08_cromada_preta_8383_2_20230522135939.jpeg" alt="Grade frontal Frontier">
+  <h3>Grade Frontal Frontier</h3>
+  <p>Grade dianteira robusta e cromada, resistente e moderna.</p>
+  <div class="preco">R$ 970,00</div>
+  <a href="p32.html" class="btn-comprar">Comprar</a>
+</div>
+
+<!-- ===== PEUGEOT ===== -->
+<div class="produto">
+  <img src="https://images.tcdn.com.br/img/img_prod/940224/par_amortecedor_de_suspensao_dianteiro_kit_de_coxim_com_rolamento_batente_e_coifa_citroen_c3_2012_em_23807_2_683d17307d6b8fd2c1182b1ec50faa09.png" alt="Amortecedor 208">
+  <h3>Amortecedor Dianteiro Peugeot 208</h3>
+  <p>Amortecedor pressurizado para estabilidade e conforto de direção.</p>
+  <div class="preco">R$ 460,00</div>
+  <a href="p33.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://images.tcdn.com.br/img/img_prod/659062/par_farol_dianteiro_peugeot_308_2012_2013_2014_2015_17765_1_20230522121505.jpg" alt="Farol Peugeot 308">
+  <h3>Farol Dianteiro Peugeot 308</h3>
+  <p>Farol com design esportivo e iluminação de alta intensidade.</p>
+  <div class="preco">R$ 710,00</div>
+  <a href="p34.html" class="btn-comprar">Comprar</a>
+</div>
+
+<!-- ===== CITROËN ===== -->
+<div class="produto">
+  <img src="https://images.tcdn.com.br/img/img_prod/599029/lanterna_traseira_citroen_c3_2013_2014_2015_2016_2017_2018_2019_2020_mala_6569_1_5b30a58d87640d97f719be11ddf16806_20250826155148.png" alt="Lanterna Traseira C3">
+  <h3>Lanterna Traseira Citroën C3</h3>
+  <p>Lanterna com encaixe perfeito e alta durabilidade de vedação.</p>
+  <div class="preco">R$ 580,00</div>
+  <a href="p35.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://autoglass.vteximg.com.br/arquivos/ids/235850-400-400/b44f6214f8bb47b425811ed705c00a57_0981e6ae-2bf6-4eb2-993e-c33f17694302_637890995448289069" alt="Retrovisor C4 Lounge">
+  <h3>Retrovisor Elétrico C4 Lounge</h3>
+  <p>Retrovisor completo com regulagem elétrica e pintura preta.</p>
+  <div class="preco">R$ 420,00</div>
+  <a href="p36.html" class="btn-comprar">Comprar</a>
+</div>
+
+<!-- ===== JEEP ===== -->
+<div class="produto">
+  <img src="https://images.tcdn.com.br/img/img_prod/659062/farol_compass_2017_2018_eletrico_com_motor_sem_entrada_xenon_com_led_29681_1_516afed46a22fbd2419e3f3417c0fcc9_20230522122703.jpg" alt="Farol Jeep Compass">
+  <h3>Farol Dianteiro Jeep Compass</h3>
+  <p>Farol original com LED e acabamento de alta qualidade.</p>
+  <div class="preco">R$ 1.280,00</div>
+  <a href="p37.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://cdn.awsli.com.br/600x450/2488/2488646/produto/238867806/kitsku117098_1-wlrskyescc.jpeg" alt="Lanterna Traseira Renegade">
+  <h3>Lanterna Traseira Jeep Renegade</h3>
+  <p>Lanterna moderna com design em “X” e iluminação LED.</p>
+  <div class="preco">R$ 890,00</div>
+  <a href="p38.html" class="btn-comprar">Comprar</a>
+</div>
+
+<!-- ===== FORD ===== -->
+<div class="produto">
+  <img src="https://images.tcdn.com.br/img/img_prod/659062/farol_dianteiro_ford_ka_2008_2009_2010_2011_2012_2013_cromado_29581_1_833fbca22babcf5cefd19d67f7575f7a_20230522124109.jpg" alt="Farol Ka">
+  <h3>Farol Dianteiro Ford Ka</h3>
+  <p>Farol com lente cristal e design moderno, fácil instalação.</p>
+  <div class="preco">R$ 610,00</div>
+  <a href="p39.html" class="btn-comprar">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://images.tcdn.com.br/img/img_prod/327839/amortecedor_traseiro_ecosport_4x2_4x4_2012_ate_2015_par_reciclado_37867_1_f47b0417a5b928470b2d3471a12cbe27.png" alt="Amortecedor EcoSport">
+  <h3>Amortecedor Traseiro EcoSport</h3>
+  <p>Amortecedor reforçado, ideal para uso urbano e off-road.</p>
+  <div class="preco">R$ 520,00</div>
+  <a href="p40.html" class="btn-comprar">Comprar</a>
+</div>
+
+<!-- ===== MITSUBISHI ===== -->
+<div class="produto">
+  <img src="https://images.tcdn.com.br/img/img_prod/1027273/filtro_de_ar_do_motor_tecfil_arl4139_227_1_bfe3991991703773da0e24300c361e5b_20230802111049.jpg" alt="Filtro de ar L200">
+  <h3>Filtro de Ar L200 Triton</h3>
+  <p>Filtro de alta eficiência para motores diesel 2.4 e 3.2.</p>
+  <div class="preco">R$ 160,00</div>
+  <a href="p41.html" class="btn-comprar">Comprar</a>
+</div>
+
+      </div>
+      <div class="avaliacao">
+        <span class="estrelas">
+          <span class="estrela" data-valor="1">☆</span>
+          <span class="estrela" data-valor="2">☆</span>
+          <span class="estrela" data-valor="3">☆</span>
+          <span class="estrela" data-valor="4">☆</span>
+          <span class="estrela" data-valor="5">☆</span>
+        </span>
+        <span class="comentario">Avalie nossos produtos!</span>
+      </div>
+    </section>
+
+
+
+  <div class="frete-container">
+    <h2>Calcular Frete</h2>
+    <p>Digite seu CEP para consultar o endereço e calcular o frete estimado.</p>
+
+    <div class="frete-form">
+      <input type="text" id="cep" placeholder="Digite seu CEP" maxlength="9">
+      <button onclick="buscarCEP()">Buscar CEP</button>
+    </div>
+
+    <div id="resultado" class="frete-resultado"></div>
+  </div>
+
+  <script src="frete.js"></script>
+
+  
+
+  <!-- ====== SEÇÃO DE SERVIÇOS ====== -->
+  <section class="servicos" id="servicos">
+    <h2 class="titulo">Serviços da Oficina</h2>
+
+    <div class="cards-servicos">
+      <div class="card">
+        <div class="icone">🔧</div>
+        <h3>Manutenção Preventiva</h3>
+        <p>Revisão completa do seu veículo para garantir performance e segurança.</p>
+        <span class="preco">A partir de R$ 250</span>
+        <button class="btn-agendar" data-servico="Manutenção Preventiva">Agendar</button>
+      </div>
+
+      <div class="card">
+        <div class="icone">⚙️</div>
+        <h3>Preparação de Motor</h3>
+        <p>Turbine seu motor com nossa equipe especializada em performance.</p>
+        <span class="preco">Sob consulta</span>
+        <button class="btn-agendar" data-servico="Preparação de Motor">Agendar</button>
+      </div>
+
+      <div class="card">
+        <div class="icone">🎨</div>
+        <h3>Customização</h3>
+        <p>Envelopamento, pintura e personalização completa do seu carro.</p>
+        <span class="preco">A partir de R$ 1.500</span>
+        <button class="btn-agendar" data-servico="Customização">Agendar</button>
+      </div>
+
+      <div class="card">
+        <div class="icone">⚡</div>
+        <h3>Instalação Elétrica</h3>
+        <p>Som automotivo, alarmes e sistemas elétricos de última geração.</p>
+        <span class="preco">A partir de R$ 400</span>
+        <button class="btn-agendar" data-servico="Instalação Elétrica">Agendar</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== BANNER DE AÇÃO ====== -->
+  <section class="banner-agendar">
+    <h2>Agende sua revisão agora!</h2>
+    <p>Entre em contato conosco e garanta o melhor para seu carro.</p>
+    <a href="https://wa.me/55SEUNUMEROAQUI" target="_blank" class="btn-whatsapp">
+      💬 Falar no WhatsApp
+    </a>
+  </section>
+
+  <!-- ====== MODAL DE AGENDAMENTO ====== -->
+  <div class="modal" id="modalAgendamento">
+    <div class="modal-content">
+      <span class="fechar">&times;</span>
+      <h2>Agendar Serviço</h2>
+      <form id="formAgendamento">
+        <input type="hidden" id="tipoServico">
+        
+        <label>Nome Completo</label>
+        <input type="text" id="nome" required>
+
+        <label>Telefone</label>
+        <input type="tel" id="telefone" placeholder="(XX) XXXXX-XXXX" required>
+
+        <label>E-mail</label>
+        <input type="email" id="email" required>
+
+        <label>Data</label>
+        <input type="date" id="data" required>
+
+        <label>Horário</label>
+        <input type="time" id="hora" required>
+
+        <button type="submit" class="btn-enviar">Confirmar Agendamento</button>
+        <div id="mensagem" class="mensagem"></div>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+
+
+
+
+    <section class="projetos-clientes" id="projetos">
+      <h2>Projetos da Comunidade JDM</h2>
+      <div class="galeria-projetos">
+        <div class="projeto">
+          <img src="https://carrosbemmontados.com.br/wp-content/uploads/2025/02/Nissan-350Z-e1739402743671.jpg"
+            alt="Nissan 350Z Personalizado">
+          <p>Nissan 350Z - Projeto Turbo 500cv 🔧</p>
+        </div>
+        <div class="projeto">
+          <img src="https://i.redd.it/0ikho1ld4xh61.jpg" alt="carro cliente 2">
+          <p>Honda Civic EK - Estilo JDM Clássico 🇯🇵</p>
+        </div>
+        <div class="projeto">
+          <img src="https://autovideos.com.br/wp-content/uploads/2017/09/subaru.jpg"
+            alt="Subaru WRX STI no Nürburgring">
+          <P>Subaru WRX - Preparado para pista</P>
+        </div>
+      </div>
+    </section>
+
+    <section class="blog-jdm" id="blog">
+      <h2>Dicas & Notícias JDM</h2>
+      <div class="artigos-blog">
+        <div class="artigo">
+          <h3>Como turbinar seu carro legalmente no Brasil</h3>
+          <p>Saiba os passos para legalizar modificações e evitar multas...</p>
+          <a href="#" class="toggle-text">Leia mais</a>
+          <p class="extra-text" style="display:none; margin-top: 10px;">
+            Para turbinar seu carro legalmente no Brasil, você deve seguir algumas etapas essenciais... Para turbinar
+            seu carro legalmente no Brasil, você deve seguir algumas etapas essenciais. Modificar o desempenho do
+            veículo é uma prática comum entre os apaixonados por carros, mas é fundamental estar dentro das normas
+            estabelecidas pelo Código de Trânsito Brasileiro (CTB) e pelas resoluções do CONTRAN (Conselho Nacional de
+            Trânsito).
+
+            Veja o passo a passo para fazer isso de forma legal:
+
+            Solicite autorização prévia ao Detran
+            Antes de qualquer modificação, você deve fazer uma solicitação formal ao Detran do seu estado, informando as
+            alterações que pretende realizar. Só após a aprovação você poderá iniciar o processo de modificação.
+
+            Realize a modificação em uma oficina especializada
+            A instalação de turbo ou qualquer outra modificação deve ser feita por profissionais qualificados,
+            preferencialmente em oficinas que sigam as normas técnicas exigidas pelos órgãos de trânsito e segurança.
+
+            Faça a inspeção veicular
+            Após a modificação, o veículo deve passar por uma inspeção em uma Instituição Técnica Licenciada (ITL), que
+            irá verificar se as mudanças atendem aos requisitos de segurança e emissão de poluentes.
+
+            Atualize o documento do veículo (CRLV)
+            Com a aprovação da inspeção, você deve retornar ao Detran para registrar a alteração no Certificado de
+            Registro e Licenciamento do Veículo (CRLV). O novo documento passará a conter a observação da modificação
+            realizada.
+
+            Ande dentro da lei e evite problemas
+            Circular com um veículo modificado sem a devida regularização pode gerar multas, perda de pontos na CNH,
+            apreensão do carro e até cassação do documento. Seguindo todos os trâmites legais, você garante segurança,
+            evita dor de cabeça e ainda curte seu carro com mais desempenho.
+          </p>
+        </div>
+        <div class="artigo">
+          <h3>Guia: As melhores rodas para seu projeto</h3>
+          <p>Veja como escolher rodas de acordo com estilo e performance...</p>
+          <a href="#" class="toggle-text">Leia mais</a>
+          <p class="extra-text" style="display:none; margin-top: 10px;">
+            A escolha das rodas ideais para seu projeto envolve considerar o tamanho, o material e o design... Confira
+            os principais pontos que você deve avaliar antes de trocar as rodas do seu carro:
+
+            Tamanho (diâmetro e largura)
+            Rodas maiores podem oferecer um visual mais agressivo e melhorar a estabilidade em curvas, mas também podem
+            comprometer o conforto e exigir adaptações na suspensão. É importante respeitar os limites permitidos pela
+            legislação e pelas especificações do fabricante para evitar problemas mecânicos ou legais.
+
+            Material (aço, liga leve, forjadas)
+            Rodas de aço são mais resistentes e baratas, porém mais pesadas. Já as de liga leve (alumínio, magnésio) são
+            mais leves e melhoram o desempenho, além de oferecerem mais variedade de design. Rodas forjadas, apesar de
+            mais caras, combinam leveza e resistência, sendo ideais para projetos de alta performance.
+
+            Design (estilo e funcionalidade)
+            O visual da roda deve combinar com o estilo do carro e do projeto, mas também é importante observar aspectos
+            funcionais, como a ventilação dos freios. Rodas com design aberto ajudam na refrigeração do sistema de
+            frenagem, especialmente em carros com preparação esportiva.
+
+            Offset e furação
+            Esses detalhes técnicos garantem que a roda fique corretamente posicionada no carro. O offset (ET)
+            influencia na distância da roda em relação à suspensão e à carroceria. Já a furação (PCD) deve ser
+            compatível com o cubo original do veículo para garantir segurança e bom encaixe.
+
+            Legalização e segurança
+            Assim como outras modificações, o uso de rodas fora das medidas originais pode exigir regularização junto ao
+            Detran. Além disso, é essencial utilizar rodas certificadas e homologadas, evitando marcas de baixa
+            qualidade que podem comprometer a segurança.
+          </p>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="marcas-parceiras">
+      <h2>Nossas Marcas Parceiras</h2>
+      <div class="carrossel-marcas">
+        <img src="https://placehold.co/200x80?text=Turbo+Works" alt="Turbo Works" />
+        <img src="https://placehold.co/200x80?text=Speed+Line" alt="Speed Line" />
+        <img src="https://placehold.co/200x80?text=JDM+Factory" alt="JDM Factory" />
+        <img src="https://placehold.co/200x80?text=Racing+Gear" alt="Racing Gear" />
+      </div>
+    </section>
+
+    <section class="sobre" id="sobre">
+      <h1>Sobre Nós</h1>
+      <h3>A JDM Peças nasceu de uma paixão. Fundada no Brasil por entusiastas do universo automotivo japonês, a empresa
+        surgiu com um objetivo claro: atender a um público que, por muito tempo, ficou sem opções confiáveis no mercado
+        nacional — os apaixonados por carros importados, especialmente os icônicos modelos vindos do Japão.</h3>
+    </section>
+
+    <section class="colaboradores-section" id="colaboradores">
+      <h2 class="colaboradores-title">Nossos colaboradores</h2>
+      <div class="colaboradores-grid">
+        <div class="colaborador-card">
+          <img
+            src="https://blog.ulbra.br/wp-content/uploads/2022/05/Conhe%C3%A7a-mais-sobre-a-Engenharia-Mec%C3%A2nica-Automotiva.jpg"
+            alt="Engenharia Mecânica" class="colaborador-foto">
+          <div class="colaborador-nome">Darian Velk</div>
+          <div class="colaborador-cargo">Engenheiro de Motores de Alta Performance</div>
+        </div>
+        <div class="colaborador-card">
+          <img
+            src="https://s2-autoesporte.glbimg.com/0JkuE9_4LXTRFZ4N6fg6KUl9Dp8=/0x0:1920x1280/888x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_cf9d035bf26b4646b105bd958f32089d/internal_photos/bs/2024/j/8/9TjBygREqW6Da3WNOY0g/ae-60-anos-alexandre-silvestre-2.jpg"
+            alt="Piloto" class="colaborador-foto">
+          <div class="colaborador-nome">Renzo Kael</div>
+          <div class="colaborador-cargo">Piloto de Testes de Protótipos Automotivos</div>
+        </div>
+        <div class="colaborador-card">
+          <img src="https://rodapemania.com.br/wp-content/uploads/2020/02/designer-de-interiores-790x480.jpg"
+            alt="Designer" class="colaborador-foto">
+          <div class="colaborador-nome">Mireya Solane</div>
+          <div class="colaborador-cargo">Designer de Interiores Automotivos de Luxo</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="espaco-mapa">
+  <div class="espaco-texto">
+    <h2>Nosso Espaço</h2>
+    <p>Ambiente moderno e confortável, projetado para oferecer o melhor atendimento e tecnologia automotiva.</p>
+  </div>
+
+  <div class="espaco-conteudo">
+    <img
+      src="https://s2-pegn.glbimg.com/4OxizdZMIKVfVysFQfL8dj0XfuA=/820x420/smart/filters:strip_icc()/s2.glbimg.com/z81sD4gXFJCiSad00SMoJiKOkXk=/600x0/filters:quality(70)/i.s3.glbimg.com/v1/AUTH_ba41d7b1ff5f48b28d3c5f84f30a06af/internal_photos/bs/2022/r/5/4VNpYrSDSKjOK2JaqBhg/jpg"
+      alt="Oficina moderna" class="espaco-img">
+
+    <div class="mapa">
+      <h3>Nosso Endereço</h3>
+      <img
+        src="https://www.freecodecamp.org/portuguese/news/content/images/2022/11/Google-maps-location.png"
+        alt="Localização no mapa" class="mapa-img">
+    </div>
+  </div>
+</section>
+
+    <section class="contato" id="contato">
+      <h1>Contato</h1>
+      <h3>Email: contato@JDMpeças.com.br</h3>
+      <h3>WhatsApp: (11) 94002-8922</h3>
+      <h3>Endereço: Av Japão 1327 - São Paulo/SP</h3>
+    </section>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 JDMpeças. Todos os direitos reservados.
+      <DIV></DIV>
+     CNPJ 63.362.361/0001-06
+    </p>
+    <div class="footer-icons">
+      <a href="https://www.instagram.com/jdmpecas" target="_blank" title="Instagram">
+        <i class="fab fa-instagram"></i>
+      </a>
+      <a href="https://www.tiktok.com/@jdmpecas" target="_blank" title="TikTok">
+        <i class="fab fa-tiktok"></i>
+      </a>
+      <a href="https://wa.me/5511940028922" target="_blank" title="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+      </a>
+    </div>
+  </footer>
+
+  <div id="cookie-consent" class="cookie-banner">
+    <p>Usamos cookies para melhorar sua experiência em nosso site. <a href="/politica-de-cookies" target="_blank">Saiba
+        mais</a>.</p>
+    <div class="cookie-buttons">
+      <button onclick="acceptCookies()">Aceitar todos</button>
+      <button onclick="declineCookies()">Recusar todos</button>
+
+    </div>
+  </div>
+
+  <script>
+    function acceptCookies() {
+      document.getElementById('cookie-consent').style.display = 'none';
+    }
+
+    function declineCookies() {
+      document.getElementById('cookie-consent').style.display = 'none';
+    }
+
+    // Toggle para artigos do blog
+    document.querySelectorAll('.toggle-text').forEach(function (link) {
+      link.addEventListener('click', function (e) {
+        e.preventDefault();
+        const extraText = this.parentNode.querySelector('.extra-text');
+        if (extraText.style.display === 'none') {
+          extraText.style.display = 'block';
+          this.textContent = 'Leia menos';
+        } else {
+          extraText.style.display = 'none';
+          this.textContent = 'Leia mais';
+        }
+      });
+    });
+  </script>
+  <!-- Modal de Login -->
+  <div id="login-modal" style="display:none; 
+     position:fixed; top:0; left:0; width:100%; height:100%; 
+     background:rgba(0,0,0,0.6); justify-content:center; align-items:center; z-index:1000;">
+
+    <div style="background:#fff; padding:20px; border-radius:10px; min-width:300px;">
+      <h2>Entrar</h2>
+      <form id="login-form">
+        <input type="text" id="login-usuario" placeholder="Usuário" required><br><br>
+        <input type="password" id="login-senha" placeholder="Senha" required><br><br>
+        <button type="submit">Login</button>
+        <button type="button" id="btn-fechar-login">Fechar</button>
+      </form>
+      <button id="btn-logout">Logout</button>
+      <p id="login-status">Não logado</p>
+    </div>
+  </div>
+  <script src="cookies.js"></script>
+  <link rel="stylesheet" href="login.css">
+
+  <!-- Carrinho Modal -->
+  <div id="cart-modal" class="cart-modal">
+    <div class="cart-content">
+      <span class="close-cart">&times;</span>
+      <h2>Meu Carrinho</h2>
+      <ul id="cart-items"></ul>
+      <p id="cart-total">Total: R$ 0,00</p>
+      <button id="finalizar-compra">Finalizar compra</button>
+    </div>
+  </div>
+
+</body>
+
+</html>

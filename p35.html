@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Retrovisor Gol G7 Elétrico</title>
+  <style>
+    body {font-family:'Segoe UI',sans-serif;background:#f9f9f9;margin:0;padding:0;}
+    header {background:#0b4700;color:#fff;text-align:center;padding:20px;}
+    .container {max-width:1100px;margin:40px auto;padding:20px;display:flex;flex-wrap:wrap;gap:40px;background:#fff;border-radius:12px;box-shadow:0 4px 10px rgba(0,0,0,0.1);}
+    .product-image{flex:1 1 400px;display:flex;align-items:center;justify-content:center;}
+    .product-image img{width:100%;max-width:480px;border-radius:10px;}
+    .product-details{flex:1 1 500px;}
+    .product-details h2{color:#222;margin-bottom:10px;}
+    .product-details p{color:#444;line-height:1.6;}
+    .price{font-size:24px;color:#1e8a00;margin-top:20px;font-weight:bold;}
+    .buttons{margin-top:30px;display:flex;gap:15px;flex-wrap:wrap;}
+    button{padding:15px 30px;font-size:16px;border:none;border-radius:6px;cursor:pointer;transition:0.3s;}
+    .btn-cart{background:#058d00;color:white;}
+    .btn-cart:hover{background:#007a0f;}
+    .btn-buy{background:#0b4700;color:white;}
+    .btn-buy:hover{background:#0a3d00;}
+    footer{text-align:center;color:#999;font-size:14px;padding:20px;margin-top:60px;}
+  </style>
+</head>
+<body>
+  <header><h1>Retrovisor Gol G7 Elétrico</h1></header>
+  <div class="container">
+    <div class="product-image">
+      <img src="https://via.placeholder.com/480x320?text=Retrovisor+Gol+G7+El%C3%A9trico" alt="Retrovisor Gol G7 Elétrico">
+    </div>
+    <div class="product-details">
+      <h2>Visibilidade e praticidade com ajuste elétrico</h2>
+      <p>O Retrovisor Elétrico para Gol G7 oferece conforto e segurança, com ajuste preciso e acabamento que se integra ao design original do veículo.</p>
+      <div class="price">R$ 1.980,00</div>
+      <div class="buttons">
+        <button class="btn-cart" onclick="adicionarCarrinho('Retrovisor Gol G7 Elétrico',1980)">Adicionar ao Carrinho</button>
+        <button class="btn-buy" onclick="window.location.href='checkout.html'">Comprar Agora</button>
+      </div>
+    </div>
+  </div>
+  <footer>&copy; 2025 Sua Loja de Autopeças. Todos os direitos reservados.</footer>
+  <script>
+    function adicionarCarrinho(nome, preco){
+      const carrinho = JSON.parse(localStorage.getItem("carrinho")) || [];
+      carrinho.push({ nome, preco });
+      localStorage.setItem("carrinho", JSON.stringify(carrinho));
+      window.location.href = "index.html";
+    }
+  </script>
+</body>
+</html>
